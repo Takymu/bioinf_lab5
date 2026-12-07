@@ -18,7 +18,9 @@
 
 ## Структурное выравнивание
 
-Оба файла PDB загружены в веб-инструмент RCSB PDB Pairwise Structure Alignment. Для каждого файла выбрана единственная цепь A. RoseTTAFold2 использована как опорная модель, метод выравнивания — **jFATCAT-flexible**. [Инструмент RCSB PDB](https://www.rcsb.org/alignment) · [Параметры на снимке экрана](alignment/rcsb_input.png) · [Результат в веб-интерфейсе](alignment/rcsb_result.png)
+Оба файла PDB загружены в веб-инструмент RCSB PDB Pairwise Structure Alignment. RoseTTAFold2 использована как опорная модель, метод выравнивания — **jFATCAT-flexible**. [Инструмент RCSB PDB](https://www.rcsb.org/alignment) · [Параметры на снимке экрана](alignment/rcsb_input.png) · [Результат в веб-интерфейсе](alignment/rcsb_result.png)
+
+Для загруженных PDB форма RCSB предлагает выбрать цепь и диапазон остатков. Оба файла содержат по одной мономерной модели. В соответствии с указанием `Assembly 1, Chain A` для каждой структуры выбрана вся её единственная цепь A, остатки 1–100.
 
 | Показатель | Значение |
 | --- | ---: |
