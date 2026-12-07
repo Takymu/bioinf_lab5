@@ -1,0 +1,260 @@
+{
+  "info": {
+    "uuid": "04b6a6dd-8651-4813-969c-24bf695b1e84",
+    "status": "COMPLETE"
+  },
+  "meta": {
+    "alignment_mode": "pairwise",
+    "alignment_method": "fatcat-flexible"
+  },
+  "results": [
+    {
+      "structures": [
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/2fd7b33c-05fe-47e2-abc2-a7669dcd2cf2/RoseTTAFold2.bcif",
+          "format": "mmcif",
+          "is_binary": true,
+          "name": "RoseTTAFold2.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        },
+        {
+          "url": "https://user-upload.rcsb.org/v1/download/ae36c8fc-4c4e-46ab-8142-b8fc653a32a7/AlphaFold2.bcif",
+          "format": "mmcif",
+          "is_binary": true,
+          "name": "AlphaFold2.pdb",
+          "selection": {
+            "asym_id": "A"
+          }
+        }
+      ],
+      "structure_alignment": [
+        {
+          "regions": [
+            [
+              {
+                "asym_id": "A",
+                "beg_seq_id": 16,
+                "beg_index": 0,
+                "length": 1
+              },
+              {
+                "asym_id": "A",
+                "beg_seq_id": 18,
+                "beg_index": 2,
+                "length": 18
+              }
+            ],
+            [
+              {
+                "asym_id": "A",
+                "beg_seq_id": 2,
+                "beg_index": 0,
+                "length": 1
+              },
+              {
+                "asym_id": "A",
+                "beg_seq_id": 4,
+                "beg_index": 2,
+                "length": 18
+              }
+            ]
+          ],
+          "transformations": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              0.4951325166693581,
+              0.8550843391357139,
+              0.15386540839807866,
+              0.0,
+              0.4445030169369517,
+              -0.40147922255954427,
+              0.800769318709785,
+              0.0,
+              0.7464990682315793,
+              -0.32809328980920116,
+              -0.5788729863377291,
+              0.0,
+              -18.727170896737178,
+              -23.476563707535952,
+              21.5529511244929,
+              1.0
+            ]
+          ],
+          "summary": {
+            "scores": [
+              {
+                "value": 2.68,
+                "type": "RMSD"
+              },
+              {
+                "value": 28.88,
+                "type": "similarity-score"
+              }
+            ],
+            "n_aln_residue_pairs": 19
+          }
+        },
+        {
+          "regions": [
+            [
+              {
+                "asym_id": "A",
+                "beg_seq_id": 36,
+                "beg_index": 34,
+                "length": 49
+              }
+            ],
+            [
+              {
+                "asym_id": "A",
+                "beg_seq_id": 36,
+                "beg_index": 34,
+                "length": 49
+              }
+            ]
+          ],
+          "transformations": [
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ],
+            [
+              -0.39101859576993503,
+              0.06127829789928318,
+              0.9183405838623683,
+              0.0,
+              -0.5416634298822278,
+              -0.8220102827156057,
+              -0.17578345723654576,
+              0.0,
+              0.7441136919116129,
+              -0.566166111063156,
+              0.35461351947337383,
+              0.0,
+              -3.37232509783548,
+              -2.824348029244976,
+              -0.6591568901357547,
+              1.0
+            ]
+          ],
+          "summary": {
+            "scores": [
+              {
+                "value": 128.54,
+                "type": "similarity-score"
+              },
+              {
+                "value": 3.41,
+                "type": "RMSD"
+              }
+            ],
+            "n_aln_residue_pairs": 49
+          }
+        }
+      ],
+      "sequence_alignment": [
+        {
+          "sequence": "MESMFEDDISILTQEALGPSEVWLDSPGDPSLGGDMCSASHFALITAYGDIKERLGGLERENATLRRRLKVYEIKYPLISDFGEEHGFSLYEIKDGSLLE",
+          "regions": [
+            {
+              "asym_id": "A",
+              "beg_seq_id": 16,
+              "beg_index": 0,
+              "length": 20
+            },
+            {
+              "asym_id": "A",
+              "beg_seq_id": 36,
+              "beg_index": 34,
+              "length": 49
+            }
+          ],
+          "gaps": [
+            {
+              "beg_index": 20,
+              "length": 14
+            }
+          ]
+        },
+        {
+          "sequence": "MESMFEDDISILTQEALGPSEVWLDSPGDPSLGGDMCSASHFALITAYGDIKERLGGLERENATLRRRLKVYEIKYPLISDFGEEHGFSLYEIKDGSLLE",
+          "regions": [
+            {
+              "asym_id": "A",
+              "beg_seq_id": 2,
+              "beg_index": 0,
+              "length": 83
+            }
+          ]
+        }
+      ],
+      "summary": {
+        "scores": [
+          {
+            "value": 131.2,
+            "type": "similarity-score"
+          },
+          {
+            "value": 0.71,
+            "type": "sequence-identity"
+          },
+          {
+            "value": 0.42,
+            "type": "TM-score"
+          },
+          {
+            "value": 0.75,
+            "type": "sequence-similarity"
+          },
+          {
+            "value": 3.04,
+            "type": "RMSD"
+          }
+        ],
+        "n_aln_residue_pairs": 68,
+        "n_modeled_residues": [
+          100,
+          100
+        ],
+        "seq_aln_len": 83,
+        "aln_coverage": [
+          68,
+          68
+        ]
+      }
+    }
+  ]
+}

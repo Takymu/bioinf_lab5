@@ -1,0 +1,3 @@
+POST https://alignment.rcsb.org/api/v1-beta/structures/submit 200
+GET https://alignment.rcsb.org/api/v1-beta/structures/results?uuid=04b6a6dd-8651-4813-969c-24bf695b1e84 200
+GET https://alignment.rcsb.org/api/v1-beta/structures/results?uuid=04b6a6dd-8651-4813-969c-24bf695b1e84 200
